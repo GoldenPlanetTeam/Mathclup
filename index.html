@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Math Phrases Chart</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #333;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    th, td {
+        border: 1px solid #ccc;
+        padding: 12px;
+        text-align: center;
+    }
+    th {
+        background-color: #222;
+        color: white;
+    }
+    .more-than { background-color: #d4f8d4; }
+    .less-than { background-color: #ffe1e1; }
+    .add       { background-color: #e6f0ff; }
+    .subtract  { background-color: #fff0cc; }
+    .multiply  { background-color: #f5e6ff; }
+    .divide    { background-color: #e0ffff; }
+
+    /* Hover effect */
+    tr:hover {
+        background-color: #f0f0f0;
+        transform: scale(1.01);
+        transition: 0.2s ease-in-out;
+    }
+
+    /* Responsive table for mobile */
+    @media (max-width: 600px) {
+        table, thead, tbody, th, td, tr {
+            display: block;
+            width: 100%;
+        }
+        thead tr {
+            display: none; /* Hide table header */
+        }
+        tr {
+            margin-bottom: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            padding: 10px;
+        }
+        td {
+            text-align: left;
+            padding: 10px;
+            border: none;
+            border-bottom: 1px solid #eee;
+            position: relative;
+        }
+        td:last-child {
+            border-bottom: none;
+        }
+        td::before {
+            content: attr(data-label);
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: #444;
+        }
+    }
+</style>
+</head>
+<body>
+    <h1>Math Phrases Translation Chart</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Phrase</th>
+                <th>Operation</th>
+                <th>Example</th>
+                <th>Expression</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="more-than">
+                <td data-label="Phrase">x more than y</td>
+                <td data-label="Operation">Add x to y</td>
+                <td data-label="Example">3 more than 5 = 8</td>
+                <td data-label="Expression">y + x</td>
+            </tr>
+            <tr class="less-than">
+                <td data-label="Phrase">x less than y</td>
+                <td data-label="Operation">Subtract x from y</td>
+                <td data-label="Example">3 less than 5 = 2</td>
+                <td data-label="Expression">y - x</td>
+            </tr>
+            <tr class="add">
+                <td data-label="Phrase">x added to y</td>
+                <td data-label="Operation">Add x to y</td>
+                <td data-label="Example">4 added to 7 = 11</td>
+                <td data-label="Expression">y + x</td>
+            </tr>
+            <tr class="subtract">
+                <td data-label="Phrase">x subtracted from y</td>
+                <td data-label="Operation">Subtract x from y</td>
+                <td data-label="Example">4 subtracted from 9 = 5</td>
+                <td data-label="Expression">y - x</td>
+            </tr>
+            <tr class="add">
+                <td data-label="Phrase">the sum of x and y</td>
+                <td data-label="Operation">Add x and y</td>
+                <td data-label="Example">sum of 2 and 6 = 8</td>
+                <td data-label="Expression">x + y</td>
+            </tr>
+            <tr class="subtract">
+                <td data-label="Phrase">the difference between y and x</td>
+                <td data-label="Operation">Subtract x from y</td>
+                <td data-label="Example">difference between 10 and 7 = 3</td>
+                <td data-label="Expression">y - x</td>
+            </tr>
+            <tr class="multiply">
+                <td data-label="Phrase">the product of x and y</td>
+                <td data-label="Operation">Multiply x and y</td>
+                <td data-label="Example">product of 3 and 4 = 12</td>
+                <td data-label="Expression">x × y</td>
+            </tr>
+            <tr class="divide">
+                <td data-label="Phrase">the quotient of y and x</td>
+                <td data-label="Operation">Divide y by x</td>
+                <td data-label="Example">quotient of 20 and 5 = 4</td>
+                <td data-label="Expression">y ÷ x</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+  </html>
